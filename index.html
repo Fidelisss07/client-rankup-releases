@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Client Rankup: baixar o launcher</title>
+  <meta name="description" content="Launcher de Minecraft para o Rankup do NerdZone e da Rede Veltrix. Instala sozinho o Java, o Minecraft, o Fabric e os mods, e se atualiza sozinho.">
+  <meta name="theme-color" content="#090b0f">
+  <meta property="og:title" content="Client Rankup">
+  <meta property="og:description" content="Baixe, entre e jogue. O launcher instala o resto e se atualiza sozinho.">
+  <meta property="og:image" content="img/launcher.webp">
+  <link rel="icon" href="img/logo.png">
+  <link rel="preload" href="fonts/Montserrat.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#instalar">Pular para como instalar</a>
+
+  <header class="top">
+    <a class="brand" href="#" aria-label="Client Rankup, início">
+      <img src="img/logo.png" alt="" width="34" height="34">
+      <span>Client Rankup</span>
+    </a>
+    <nav aria-label="Seções">
+      <a href="#instalar">Como instalar</a>
+      <a href="#junto">O que vem</a>
+      <a href="#perguntas">Perguntas</a>
+    </nav>
+    <a class="btn btn-small" href="https://github.com/Fidelisss07/client-rankup-releases/releases/latest" data-download>Baixar</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="stripes" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="hero-text">
+        <p class="eyebrow">Launcher para o Rankup do <strong>NerdZone</strong> e da <strong>Rede Veltrix</strong></p>
+        <h1>Baixe, entre e jogue.<br><span class="grad">O resto ele instala.</span></h1>
+        <p class="lead">O Client Rankup instala sozinho o Java, o Minecraft 1.21.10, o Fabric, os mods de FPS e o
+          client do servidor que você escolher. Quando sai versão nova, ele se atualiza sozinho.</p>
+
+        <div class="cta">
+          <a class="btn btn-big" href="https://github.com/Fidelisss07/client-rankup-releases/releases/latest" data-download>
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>
+            <span><strong>Baixar para Windows</strong><small id="meta">Windows 10 e 11 · 64 bits</small></span>
+          </a>
+          <a class="link" href="#instalar">Como instalar ↓</a>
+        </div>
+        <p class="status" id="status" role="status" aria-live="polite"></p>
+        <p class="need">Precisa de uma conta Microsoft com o <strong>Minecraft Java</strong> original.</p>
+      </div>
+
+      <figure class="shot">
+        <div class="window">
+          <picture>
+            <source media="(max-width: 700px)" srcset="img/launcher-sm.webp">
+            <img src="img/launcher.webp" width="1320" height="900" alt="O Client Rankup aberto na página Início, com a Rede Veltrix escolhida e o botão Entrar com Microsoft.">
+          </picture>
+        </div>
+        <figcaption>O launcher de verdade, com a Rede Veltrix escolhida.</figcaption>
+      </figure>
+    </section>
+
+    <section class="steps" id="instalar" aria-labelledby="t-instalar">
+      <h2 id="t-instalar">Instalar em 3 passos</h2>
+      <ol>
+        <li class="step">
+          <span class="num" aria-hidden="true">1</span>
+          <h3>Baixe e abra o instalador</h3>
+          <p>O arquivo é o <code id="file-name">Client-Rankup-Setup.exe</code>. Ele instala sem pedir administrador
+            e cria o atalho <strong>Client Rankup</strong> na Área de Trabalho.</p>
+        </li>
+        <li class="step" id="passo-2">
+          <span class="num" aria-hidden="true">2</span>
+          <h3>Se o Windows avisar, libere</h3>
+          <p>Clique em <strong>Mais informações</strong> e depois em <strong>Executar assim mesmo</strong>. O aviso
+            aparece porque o instalador não tem assinatura digital paga.</p>
+          <div class="smartscreen" aria-hidden="true">
+            <div class="ss-head">O Windows protegeu o computador</div>
+            <div class="ss-body">
+              <span class="ss-line"></span><span class="ss-line short"></span>
+              <span class="ss-link">Mais informações</span>
+            </div>
+            <div class="ss-foot"><span class="ss-btn hi">Executar assim mesmo</span><span class="ss-btn">Não executar</span></div>
+          </div>
+        </li>
+        <li class="step">
+          <span class="num" aria-hidden="true">3</span>
+          <h3>Entre e clique em Jogar</h3>
+          <p>Entre com a conta Microsoft, escolha <strong>NerdZone</strong> ou <strong>Rede Veltrix</strong> e
+            clique em <strong>Jogar</strong>. Na primeira vez ele baixa uns 700 MB; depois abre direto no servidor.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="features" id="junto" aria-labelledby="t-junto">
+      <h2 id="t-junto">O que vem junto</h2>
+      <ul>
+        <li><h3>Tudo instalado</h3><p>Java 21, Minecraft 1.21.10 e Fabric. Sem Prism, sem pasta para configurar.</p></li>
+        <li><h3>Mais FPS</h3><p>Sodium, Lithium, FerriteCore, ImmediatelyFast, Entity Culling e outros. Iris para shaders, se quiser.</p></li>
+        <li><h3>Um client por servidor</h3><p>O NerdZone Client e o Veltrix Client, cada um com a cara e os painéis do seu servidor.</p></li>
+        <li><h3>HUD do Rankup</h3><p>Agenda dos eventos, painéis arrastáveis, avisos e a Central de Ajuda (<kbd>Shift</kbd> direito no jogo).</p></li>
+        <li><h3>Atualiza sozinho</h3><p>Baixa a versão nova em segundo plano e instala quando você fecha o launcher.</p></li>
+        <li><h3>Seu login fica seu</h3><p>Você entra pela página da Microsoft. O launcher nunca guarda a sua senha.</p></li>
+      </ul>
+    </section>
+
+    <section class="rules" aria-labelledby="t-regras">
+      <h2 id="t-regras">Ele só lê e desenha. Nunca joga por você.</h2>
+      <p>O client mostra na sua tela o que o servidor já mostra. Não minera, não clica, não manda comando sozinho e
+        não tem X-ray nem nada do tipo. As regras de cada servidor valem do mesmo jeito, com ou sem client.</p>
+    </section>
+
+    <section class="faq" id="perguntas" aria-labelledby="t-faq">
+      <h2 id="t-faq">Perguntas</h2>
+      <details>
+        <summary>Preciso ter o Minecraft comprado?</summary>
+        <p>Sim. Uma conta Microsoft com o Minecraft: Java Edition. O launcher não funciona com conta pirata.</p>
+      </details>
+      <details>
+        <summary>Funciona no Mac, no Linux ou no celular?</summary>
+        <p>Não. Só no Windows 10 ou 11 (64 bits). Se você está no celular, mande este link para o seu PC.</p>
+      </details>
+      <details>
+        <summary>Como eu atualizo?</summary>
+        <p>Não precisa fazer nada: ele procura versão nova quando abre, baixa em segundo plano e instala quando
+          você fecha. Se quiser na hora, clique em <strong>Atualizar · Reiniciar</strong> na barra de cima. Quem tem
+          a versão 0.7.0 precisa baixar daqui uma vez; dali em diante é automático.</p>
+      </details>
+      <details>
+        <summary>Por que o Windows ou o antivírus avisa?</summary>
+        <p>Porque o instalador não tem uma assinatura digital paga, então o Windows não conhece quem fez. Baixe
+          sempre por esta página ou pelo <a href="https://github.com/Fidelisss07/client-rankup-releases/releases">GitHub do projeto</a>.</p>
+      </details>
+      <details>
+        <summary>Posso tomar ban por usar?</summary>
+        <p>O client não faz nada que um jogador normal não consegue: só lê e desenha informação na tela. Mesmo
+          assim, ele não é oficial. Não use outros mods de trapaça junto e siga as regras do servidor.</p>
+      </details>
+      <details>
+        <summary>Quanto espaço precisa?</summary>
+        <p>Uns 2 GB livres. A primeira abertura baixa uns 700 MB.</p>
+      </details>
+      <details>
+        <summary>Como desinstalo?</summary>
+        <p>Configurações do Windows → Aplicativos → <strong>Client Rankup</strong> → Desinstalar.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>Projeto pessoal feito por Fidelis. Não oficial: sem ligação com o NerdZone, a Rede Veltrix, a Mojang ou a
+      Microsoft. Minecraft é marca da Mojang Studios.</p>
+    <p><a href="https://github.com/Fidelisss07/client-rankup-releases/releases">Todas as versões</a></p>
+  </footer>
+</body>
+</html>
